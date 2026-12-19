@@ -1,0 +1,2 @@
+# Knowledge governance
+Maintain claim registers with source URL, speaker, date, claim, official verification, experiment, outcome and status. Instructor opinions are hypotheses. Do not store private transcripts in this public repository. Initial public source: https://www.youtube.com/watch?v=P2aSNlautCg . Commercial lessons: own assets, investigate sub-niches, prioritize qualified leads, avoid overreliance on map heatmaps, audit architecture and internal links. Exact-match domains and rapid ranking claims are not guarantees.
