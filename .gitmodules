@@ -1,0 +1,3 @@
+[submodule "vendor/zola"]
+	path = vendor/zola
+	url = https://github.com/ibelick/zola.git
