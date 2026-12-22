@@ -1,0 +1,42 @@
+{
+  "property_id": "everett-demo",
+  "mode": "synthetic",
+  "checks": [
+    {
+      "surface": "organic",
+      "query": "interior painter Everett WA",
+      "location": "Everett, WA",
+      "device": "mobile",
+      "target": "example.com",
+      "provider": "fixture",
+      "depth": 20
+    },
+    {
+      "surface": "organic",
+      "query": "house painting estimate Everett",
+      "location": "Everett, WA",
+      "device": "mobile",
+      "target": "example.com",
+      "provider": "fixture",
+      "depth": 20
+    },
+    {
+      "surface": "organic",
+      "query": "cabinet painting Everett",
+      "location": "Everett, WA",
+      "device": "mobile",
+      "target": "example.com",
+      "provider": "fixture",
+      "depth": 20
+    },
+    {
+      "surface": "ai",
+      "query": "Who offers interior painting in Everett Washington?",
+      "location": "Everett, WA",
+      "device": "mobile",
+      "target": "example.com",
+      "provider": "fixture",
+      "depth": null
+    }
+  ]
+}
