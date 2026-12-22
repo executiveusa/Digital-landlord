@@ -11,6 +11,7 @@
 - [contractor-qualification](contractor-qualification/SKILL.md): Verify fulfillment partners before routing.
 - [lead-operations](lead-operations/SKILL.md): Attribute and route qualified inquiries.
 - [revenue-operations](revenue-operations/SKILL.md): Track actual collected rent and commissions.
+- [visibility-monitor](visibility-monitor/SKILL.md): Weekly repeatable rank and AI citation evidence; offline zero-spend ledger.
 - [portfolio-monitor](portfolio-monitor/SKILL.md): Maintain properties over five years.
 - [teacher-research](teacher-research/SKILL.md): Convert instructor teachings into tested rules.
 - [rank-and-rent-guardian](rank-and-rent-guardian/SKILL.md): Prevent commercial and SEO mistakes.
